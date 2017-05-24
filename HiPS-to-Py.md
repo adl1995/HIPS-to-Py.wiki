@@ -1,0 +1,16 @@
+Welcome to the HIPS-to-Py wiki!
+
+## Links to Google Docs for all telecons
+
+### March 30, 2017
+[https://docs.google.com/document/d/1mTt-JF26XjaYfQUw_cMuoMJL1RgWHEmhGqbVuUEqYOM/edit?usp=sharing](https://docs.google.com/document/d/1mTt-JF26XjaYfQUw_cMuoMJL1RgWHEmhGqbVuUEqYOM/edit?usp=sharing)
+
+### May 24, 2017
+[https://docs.google.com/document/d/1qa8PbtGcJccrLH1cYvw7uu7qppJ0hctoD1mYV2hqzkQ/edit?usp=sharing](https://docs.google.com/document/d/1qa8PbtGcJccrLH1cYvw7uu7qppJ0hctoD1mYV2hqzkQ/edit?usp=sharing)
+
+### May 30, 2017
+
+## Other documents
+
+### Drawing algorithm for HiPS client
+[https://docs.google.com/document/d/1ooKTeaosHv6Bnovwfk2LOpvxi_PHLGgacz0uLnMtB38/edit?usp=sharing](https://docs.google.com/document/d/1ooKTeaosHv6Bnovwfk2LOpvxi_PHLGgacz0uLnMtB38/edit?usp=sharing)
