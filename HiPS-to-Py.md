@@ -8,8 +8,12 @@ Welcome to the HIPS-to-Py wiki!
 ### May 24, 2017
 [https://docs.google.com/document/d/1qa8PbtGcJccrLH1cYvw7uu7qppJ0hctoD1mYV2hqzkQ/edit?usp=sharing](https://docs.google.com/document/d/1qa8PbtGcJccrLH1cYvw7uu7qppJ0hctoD1mYV2hqzkQ/edit?usp=sharing)
 
-### May 30, 2017
+### May 31, 2017
 [https://docs.google.com/document/d/1D3bEJuSH4d99u9dH_hGur3jbbPNapRI2hduYHCH9NKk/edit?usp=sharing](https://docs.google.com/document/d/1D3bEJuSH4d99u9dH_hGur3jbbPNapRI2hduYHCH9NKk/edit?usp=sharing)
+
+### June 07, 2017
+[https://docs.google.com/document/d/16jNlDsNZHI6wubikg3Giiw-GM5GavkdLSSWgrdOdSmA/edit?usp=sharing](https://docs.google.com/document/d/16jNlDsNZHI6wubikg3Giiw-GM5GavkdLSSWgrdOdSmA/edit?usp=sharing)
+
 ## Other documents
 
 ### Google Summer of Code application
