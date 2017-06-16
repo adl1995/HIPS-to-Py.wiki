@@ -1,4 +1,13 @@
-Welcome to the HIPS-to-Py wiki!
+**hips** is a Python client for Hierarchical Progressive Surveys (HiPS). The library extends a low and high level API for exploring or creating WCS / HEALPix images. Currently, there are clients built using HiPS, such as Aladin and Aladin Lite, but they are written in Java and JavaScript, respectively. The library allows that for a given World Coordinate System and image size (nx, ny), create a NumPy array containing the image by fetching tiles
+and projecting them onto an larger image array.
+
+**This project is a part of Google Summer of Code 2017 and is in early stage of development**.
+
+## Resources
+* [Introduction](http://hips.readthedocs.io/en/latest/)
+* [API reference](http://hips.readthedocs.io/en/latest/api.html)
+* [Installation](http://hips.readthedocs.io/en/latest/installation.html)
+* [Tile drawing algorithm](http://hips.readthedocs.io/en/latest/drawing_algo.html)
 
 ## Links to Google Docs for all telecons
 
@@ -20,7 +29,5 @@ Welcome to the HIPS-to-Py wiki!
 ## Other documents
 
 ### Google Summer of Code application
-[https://github.com/adl1995/HIPS-to-Py/blob/master/documents/application.md](https://github.com/adl1995/HIPS-to-Py/blob/master/documents/application.md)
-
-### Drawing algorithm for HiPS client
-[https://docs.google.com/document/d/1ooKTeaosHv6Bnovwfk2LOpvxi_PHLGgacz0uLnMtB38/edit?usp=sharing](https://docs.google.com/document/d/1ooKTeaosHv6Bnovwfk2LOpvxi_PHLGgacz0uLnMtB38/edit?usp=sharing)
+* [Markdown](https://github.com/adl1995/HIPS-to-Py/blob/master/documents/application.md)
+* [PDF](https://summerofcode.withgoogle.com/serve/5542744687640576)
