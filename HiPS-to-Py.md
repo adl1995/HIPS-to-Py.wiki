@@ -29,6 +29,9 @@ and projecting them onto an larger image array.
 ### June 23, 2017
 [https://docs.google.com/document/d/1hYGIDfQvRRpeT3QpY1MTVp_WcPn7eOCktDuZfPuCyV0/edit?usp=sharing](https://docs.google.com/document/d/1hYGIDfQvRRpeT3QpY1MTVp_WcPn7eOCktDuZfPuCyV0/edit?usp=sharing)
 
+### June 28, 2017
+[https://docs.google.com/document/d/1sHvezaSksyv1MAAcy-dmby6RXXR4AZeVn9zje3PWF7o/edit?usp=sharing](https://docs.google.com/document/d/1sHvezaSksyv1MAAcy-dmby6RXXR4AZeVn9zje3PWF7o/edit?usp=sharing)
+
 ## Other documents
 
 ### Google Summer of Code application
