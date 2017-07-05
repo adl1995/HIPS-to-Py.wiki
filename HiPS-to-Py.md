@@ -32,6 +32,9 @@ and projecting them onto an larger image array.
 ### June 28, 2017
 [https://docs.google.com/document/d/1sHvezaSksyv1MAAcy-dmby6RXXR4AZeVn9zje3PWF7o/edit?usp=sharing](https://docs.google.com/document/d/1sHvezaSksyv1MAAcy-dmby6RXXR4AZeVn9zje3PWF7o/edit?usp=sharing)
 
+### July 05, 2017
+[https://docs.google.com/document/d/1AyTjEzbRrnRfg8wdPJVWLl-rZ5pqS1kPzpYbxIyMrYw/edit?usp=sharing](https://docs.google.com/document/d/1AyTjEzbRrnRfg8wdPJVWLl-rZ5pqS1kPzpYbxIyMrYw/edit?usp=sharing)
+
 ## Other documents
 
 ### Google Summer of Code application
