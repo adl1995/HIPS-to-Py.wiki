@@ -41,5 +41,5 @@ and projecting them onto an larger image array.
 ## Other documents
 
 ### Google Summer of Code application
-* [Markdown](https://github.com/adl1995/HIPS-to-Py/blob/master/documents/application.md)
-* [PDF](https://summerofcode.withgoogle.com/serve/5542744687640576)
+* [PDF](https://github.com/adl1995/HIPS-to-Py/blob/master/documents/OpenAstronomy-applicaiton-short.pdf)
+* [Markdown (old)](https://github.com/adl1995/HIPS-to-Py/blob/master/documents/application.md)
