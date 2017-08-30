@@ -53,6 +53,9 @@ and projecting them onto an larger image array.
 ### August 23, 2017
 [https://docs.google.com/document/d/1SK05OY_Z7MHM8vHgZNQy4AfKmS4WuBFpZh0UY_6ohF4/edit?usp=sharing](https://docs.google.com/document/d/1SK05OY_Z7MHM8vHgZNQy4AfKmS4WuBFpZh0UY_6ohF4/edit?usp=sharing)
 
+### August 30, 2017
+[https://docs.google.com/document/d/1YReS3HIW52rmdCeuCB3zPCYY1lD63zAaL8dNckMbW7U/edit?usp=sharing](https://docs.google.com/document/d/1YReS3HIW52rmdCeuCB3zPCYY1lD63zAaL8dNckMbW7U/edit?usp=sharing)
+
 ## Other documents
 
 ### Google Summer of Code application
